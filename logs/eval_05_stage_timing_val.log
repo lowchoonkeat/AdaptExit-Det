@@ -1,0 +1,86 @@
+python.exe : Corrupt JPEG data: 786 extraneous bytes before marker 0xd9
+At code/run_all.ps1:27 char:5
++     & $py @pyArgs *>> $log
++     ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Corrupt JPEG da...ore marker 0xd9:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Corrupt JPEG data: 305 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 366 extraneous bytes before marker 0xd9
+[time-stages] seed42 val pass 1/3
+Corrupt JPEG data: 786 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 305 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 366 extraneous bytes before marker 0xd9
+[time-stages] seed42 val pass 2/3
+Corrupt JPEG data: 786 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 305 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 366 extraneous bytes before marker 0xd9
+[time-stages] seed42 val pass 3/3
+Corrupt JPEG data: 786 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 305 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 366 extraneous bytes before marker 0xd9
+[time-stages] saved results/timing_stages_seed42_val.csv mean ms: {'A': 4.421, 'h3': 0.311, 'B': 0.721, 'h4': 0.241, 'C': 0.734, 'D3': 4.291, 'D4': 3.268, 'DF': 3.136}
+[time-stages] seed123 val pass 1/3
+Corrupt JPEG data: 786 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 305 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 366 extraneous bytes before marker 0xd9
+[time-stages] seed123 val pass 2/3
+Corrupt JPEG data: 786 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 305 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 366 extraneous bytes before marker 0xd9
+[time-stages] seed123 val pass 3/3
+Corrupt JPEG data: 786 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 305 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 366 extraneous bytes before marker 0xd9
+[time-stages] saved results/timing_stages_seed123_val.csv mean ms: {'A': 4.415, 'h3': 0.308, 'B': 0.719, 'h4': 0.24, 'C': 0.737, 'D3': 4.521, 'D4': 3.488, 'DF': 3.14}
+[time-stages] seed456 val pass 1/3
+Corrupt JPEG data: 786 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 305 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 366 extraneous bytes before marker 0xd9
+[time-stages] seed456 val pass 2/3
+Corrupt JPEG data: 786 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 305 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 366 extraneous bytes before marker 0xd9
+[time-stages] seed456 val pass 3/3
+Corrupt JPEG data: 786 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 305 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 366 extraneous bytes before marker 0xd9
+[time-stages] saved results/timing_stages_seed456_val.csv mean ms: {'A': 4.425, 'h3': 0.308, 'B': 0.725, 'h4': 0.24, 'C': 0.738, 'D3': 4.277, 'D4': 3.294, 'DF': 3.151}
+[time-stages] seed789 val pass 1/3
+Corrupt JPEG data: 786 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 305 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 366 extraneous bytes before marker 0xd9
+[time-stages] seed789 val pass 2/3
+Corrupt JPEG data: 786 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 305 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 366 extraneous bytes before marker 0xd9
+[time-stages] seed789 val pass 3/3
+Corrupt JPEG data: 786 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 305 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 366 extraneous bytes before marker 0xd9
+[time-stages] saved results/timing_stages_seed789_val.csv mean ms: {'A': 4.41, 'h3': 0.308, 'B': 0.719, 'h4': 0.24, 'C': 0.733, 'D3': 4.219, 'D4': 3.26, 'DF': 3.125}
+[time-stages] seed1024 val pass 1/3
+Corrupt JPEG data: 786 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 305 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 366 extraneous bytes before marker 0xd9
+[time-stages] seed1024 val pass 2/3
+Corrupt JPEG data: 786 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 305 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 366 extraneous bytes before marker 0xd9
+[time-stages] seed1024 val pass 3/3
+[time-stages] saved results/timing_stages_seed1024_val.csv mean ms: {'A': 4.426, 'h3': 0.308, 'B': 0.724, 'h4': 0.239, 'C': 0.736, 'D3': 4.308, 'D4': 3.267, 'DF': 3.13}

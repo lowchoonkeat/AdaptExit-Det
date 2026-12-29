@@ -1,0 +1,15 @@
+\begin{tabular}{lc}
+\toprule
+Zero-fill diagnostic (P5 input = 0), test split & value (mean $\pm$ SD over seeds) \\
+\midrule
+max P5-anchor score, P4 mode (median / max over images) & 0.0027 $\pm$ 0.0047 / 0.0027 $\pm$ 0.0047 \\
+P5-anchor boxes with score $\geq$ 0.001 per image, P4 mode (mean) & 80.2 $\pm$ 178.8 \\
+P5-derived boxes surviving NMS in the P4 path (total over test) & 207730 $\pm$ 463034 \\
+images where P4 output = P3+P4-anchor-only decoding & 62.4 $\pm$ 51.6\% \\
+max |raw P3/P4-anchor output, P4 path $-$ Full path| & 0.00e+00 \\
+P4 boxes not found in Full output (per image, mean) & 83.42 $\pm$ 155.45 \\
+Full boxes not found in P4 output (per image, mean) & 48.55 $\pm$ 22.35 \\
+images with any P4/Full box difference & 99.9 $\pm$ 0.1\% \\
+mean boxes per image (P4 / Full) & 675.1 $\pm$ 132.3 / 640.3 $\pm$ 6.0 \\
+\bottomrule
+\end{tabular}

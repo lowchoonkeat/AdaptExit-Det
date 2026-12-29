@@ -1,0 +1,24 @@
+[skip] 01_calibration
+[skip] 02_cache
+[skip] 03_crosscheck
+[skip] 04_unit_tests
+[skip] 05_stage_timing_val
+[skip] 06_select
+[skip] 07_timing_test
+[skip] 08_analysis_scale
+[skip] 09_analysis_scores
+[skip] 10_ablations
+[skip] 11_stats
+[skip] 12_qualitative
+[skip] 13_profile
+[skip] 14_e9_img512_cache
+[skip] 14_e9_img512_time
+[skip] 14_e9_img480_cache
+[skip] 14_e9_img480_time
+[skip] 14_e9_img416_cache
+[skip] 14_e9_img416_time
+[skip] 15_e9_fp16_cache
+[skip] 15_e9_fp16_time
+=== 16_e9_nop5 ===  2026-12-09T17:35:00
+=== 17_tables ===  2026-12-09T19:17:34
+all evaluation steps finished

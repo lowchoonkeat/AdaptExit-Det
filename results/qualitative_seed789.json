@@ -1,0 +1,39 @@
+{
+  "seed": "789",
+  "conf_threshold": 0.25,
+  "images": [
+    {
+      "image": "test_833.jpg",
+      "n_gt": 112,
+      "n_Full": 96,
+      "n_P4": 96,
+      "n_P3": 83,
+      "P4_extra": 0,
+      "P4_missing": 0,
+      "P3_extra": 0,
+      "P3_missing": 11
+    },
+    {
+      "image": "test_389.jpg",
+      "n_gt": 137,
+      "n_Full": 147,
+      "n_P4": 147,
+      "n_P3": 147,
+      "P4_extra": 0,
+      "P4_missing": 0,
+      "P3_extra": 0,
+      "P3_missing": 0
+    },
+    {
+      "image": "test_2682.jpg",
+      "n_gt": 192,
+      "n_Full": 186,
+      "n_P4": 185,
+      "n_P3": 181,
+      "P4_extra": 0,
+      "P4_missing": 1,
+      "P3_extra": 0,
+      "P3_missing": 6
+    }
+  ]
+}

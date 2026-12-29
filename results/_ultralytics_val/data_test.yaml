@@ -1,0 +1,6 @@
+path: data/SKU-110K
+train: results/_ultralytics_val/test.txt
+val: results/_ultralytics_val/test.txt
+test: results/_ultralytics_val/test.txt
+names:
+  0: object

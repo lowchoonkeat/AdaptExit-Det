@@ -1,0 +1,5 @@
+constant routes == fixed paths: OK
+AP50 ultralytics ap_per_class 0.901815 vs weighted(unit) 0.901815
+bootstrap AP50 mean 0.9017  CI [0.8905, 0.9099]  point 0.9018
+per-image AP50 mean 0.9044995301541214
+ALL METRIC TESTS PASSED

@@ -1,0 +1,227 @@
+{
+  "seed": "42",
+  "split": "test",
+  "n_images": 100,
+  "paths": {
+    "Full": {
+      "wall_ms_mean": 8.273780005984008,
+      "cuda_kernels_per_image": 318.3,
+      "cuda_kernel_time_ms_per_image": 15.710562149999996,
+      "memcpy_memset_events_per_image": 6.25,
+      "cpu_time_ms_per_image_profiled_call": 6.342986460000004,
+      "nms_gpu_ms_mean": 1.5422172796726228,
+      "nms_cpu_ms_mean": 4.034665999934077,
+      "module_gpu_ms_mean": {
+        "module_0": 0.5109295977652073,
+        "module_1": 0.27301440194249155,
+        "module_2": 0.8757814460992813,
+        "module_3": 0.2575615989416838,
+        "module_4": 0.9485491187870503,
+        "module_5": 0.19608896017074584,
+        "module_6": 0.8557571220397949,
+        "module_7": 0.22065023943781853,
+        "module_8": 0.6272159999608994,
+        "module_9": 0.3837315201759338,
+        "module_10": 0.050868479879572985,
+        "module_11": 0.06372543996199966,
+        "module_12": 0.6023123170435428,
+        "module_13": 0.07456895943731069,
+        "module_14": 0.10258175974711775,
+        "module_15": 0.6883926424384117,
+        "module_16": 0.19862848058342933,
+        "module_17": 0.055700480248779057,
+        "module_18": 0.566234880387783,
+        "module_19": 0.1845830402523279,
+        "module_20": 0.049429760128259656,
+        "module_21": 0.5994751976430416,
+        "decode": 3.0054326379299163,
+        "nms": 1.5422172796726228
+      },
+      "module_cpu_launch_ms_mean": {
+        "module_0": 0.28649600222706795,
+        "module_1": 0.1482550031505525,
+        "module_2": 0.49447399796918035,
+        "module_3": 0.16999900108203292,
+        "module_4": 0.7838480058126152,
+        "module_5": 0.17767199780791998,
+        "module_6": 0.7891529984772205,
+        "module_7": 0.20196099882014096,
+        "module_8": 0.609748997958377,
+        "module_9": 0.3914879949297756,
+        "module_10": 0.06792299333028495,
+        "module_11": 0.05756300059147179,
+        "module_12": 0.5519720027223229,
+        "module_13": 0.0684980081859976,
+        "module_14": 0.055996013106778264,
+        "module_15": 0.5488869978580624,
+        "module_16": 0.19715200643986464,
+        "module_17": 0.06225000135600567,
+        "module_18": 0.5418229999486357,
+        "module_19": 0.18409099546261132,
+        "module_20": 0.06153400172479451,
+        "module_21": 0.5801849928684533,
+        "decode": 2.312466000439599,
+        "nms": 4.034665999934077
+      },
+      "top10_kernels": [
+        {
+          "name": "infer",
+          "count_per_image": 1.0,
+          "ms_per_image": 12.485713550000003
+        },
+        {
+          "name": "_5x_cudnn_ampere_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148t_nt_v1",
+          "count_per_image": 19.0,
+          "ms_per_image": 0.4888506199999928
+        },
+        {
+          "name": "_ZN5cudnn26bn_fw_inf_1C11_kernel_NCHWIffLb1ELi1EEEvT0_S1_17cudnnTensorStructPKT_S2_PS3_S2_",
+          "count_per_image": 57.0,
+          "ms_per_image": 0.42141386000001657
+        },
+        {
+          "name": "_ZN6vision3ops51_GLOBAL__N__e3f0a7ae_13_nms_kernel_cu_4eed8b61_500421gather_keep_from_mask",
+          "count_per_image": 1.0,
+          "ms_per_image": 0.3228586900000061
+        },
+        {
+          "name": "_ZN17cutlass__5x_cudnn6KernelI66cutlass_tensorop_s1688fprop_optimized_tf32_128x64_16x6_nhw",
+          "count_per_image": 4.0,
+          "ms_per_image": 0.29765785000001993
+        },
+        {
+          "name": "_ZN2at6native29vectorized_elementwise_kernelILi4EZZZNS0_61_GLOBAL__N__a30504db_23_Activati",
+          "count_per_image": 57.0,
+          "ms_per_image": 0.24258466000007647
+        },
+        {
+          "name": "_ZN5cudnn19engines_precompiled16nchwToNhwcKernelIfffLb0ELb1EL21cudnnKernelDataType_t2EEEvN",
+          "count_per_image": 36.0,
+          "ms_per_image": 0.18279517000001275
+        },
+        {
+          "name": "sm86_xmma_fprop_implicit_gemm_indexed_tf32f32_tf32f32_f32_nhwckrsc_nchw_tilesize64x32x64_s",
+          "count_per_image": 9.0,
+          "ms_per_image": 0.15913434999998896
+        },
+        {
+          "name": "_ZN2at6native40_GLOBAL__N__27eda9f4_8_Shape_cu_85d9f36c30CatArrayBatchedCopy_vectorizedINS",
+          "count_per_image": 14.0,
+          "ms_per_image": 0.15321935999998437
+        },
+        {
+          "name": "_ZN7cutlass7Kernel2I51cutlass_80_tensorop_s1688gemm_256x64_16x4_nn_align4EEvNT_6ParamsE",
+          "count_per_image": 3.0,
+          "ms_per_image": 0.07581048999998559
+        }
+      ]
+    },
+    "P4": {
+      "wall_ms_mean": 8.80206200061366,
+      "cuda_kernels_per_image": 296.24,
+      "cuda_kernel_time_ms_per_image": 14.9666313900001,
+      "memcpy_memset_events_per_image": 6.2,
+      "cpu_time_ms_per_image_profiled_call": 6.013783389999994,
+      "nms_gpu_ms_mean": 1.4482995247840882,
+      "nms_cpu_ms_mean": 4.115108996629715,
+      "module_gpu_ms_mean": {
+        "module_0": 0.5011062397062779,
+        "module_1": 0.2622752001881599,
+        "module_2": 0.9029708787798881,
+        "module_3": 0.26683551967144015,
+        "module_4": 0.9471103978157044,
+        "module_5": 0.19811584040522576,
+        "module_6": 0.8148143988847732,
+        "module_7": 0.21776095971465112,
+        "module_8": 0.5943609634041787,
+        "module_9": 0.35582271993160247,
+        "module_10": 0.04646336007863283,
+        "module_11": 0.06190400069579482,
+        "module_12": 0.5663987210392952,
+        "module_13": 0.07371552016586065,
+        "module_14": 0.10707264080643654,
+        "module_15": 0.6753753599524498,
+        "module_16": 0.1843612790107727,
+        "module_17": 0.05431648015975952,
+        "module_18": 0.5329977595806121,
+        "decode": 2.9126867139339447,
+        "nms": 1.4482995247840882
+      },
+      "module_cpu_launch_ms_mean": {
+        "module_0": 0.17710599931888282,
+        "module_1": 0.14077099272981286,
+        "module_2": 0.46856600092723966,
+        "module_3": 0.16503200633451343,
+        "module_4": 0.7530839985702187,
+        "module_5": 0.1772359968163073,
+        "module_6": 0.7326889946125448,
+        "module_7": 0.1914939912967384,
+        "module_8": 0.5698620027396828,
+        "module_9": 0.35776000702753663,
+        "module_10": 0.06217100773938,
+        "module_11": 0.05395599873736501,
+        "module_12": 0.5086739989928901,
+        "module_13": 0.061178001342341304,
+        "module_14": 0.053238990949466825,
+        "module_15": 0.5122200038749725,
+        "module_16": 0.17745799268595874,
+        "module_17": 0.0589009968098253,
+        "module_18": 0.5017699941527098,
+        "decode": 2.1652709983754903,
+        "nms": 4.115108996629715
+      },
+      "top10_kernels": [
+        {
+          "name": "infer",
+          "count_per_image": 1.0,
+          "ms_per_image": 11.889619089999998
+        },
+        {
+          "name": "_5x_cudnn_ampere_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148t_nt_v1",
+          "count_per_image": 19.0,
+          "ms_per_image": 0.4890070399999901
+        },
+        {
+          "name": "_ZN5cudnn26bn_fw_inf_1C11_kernel_NCHWIffLb1ELi1EEEvT0_S1_17cudnnTensorStructPKT_S2_PS3_S2_",
+          "count_per_image": 52.0,
+          "ms_per_image": 0.4105992400000444
+        },
+        {
+          "name": "_ZN6vision3ops51_GLOBAL__N__e3f0a7ae_13_nms_kernel_cu_4eed8b61_500421gather_keep_from_mask",
+          "count_per_image": 1.0,
+          "ms_per_image": 0.3269830400000013
+        },
+        {
+          "name": "_ZN17cutlass__5x_cudnn6KernelI66cutlass_tensorop_s1688fprop_optimized_tf32_128x64_16x6_nhw",
+          "count_per_image": 4.0,
+          "ms_per_image": 0.2982457900000125
+        },
+        {
+          "name": "_ZN2at6native29vectorized_elementwise_kernelILi4EZZZNS0_61_GLOBAL__N__a30504db_23_Activati",
+          "count_per_image": 52.0,
+          "ms_per_image": 0.22949697999999008
+        },
+        {
+          "name": "_ZN5cudnn19engines_precompiled16nchwToNhwcKernelIfffLb0ELb1EL21cudnnKernelDataType_t2EEEvN",
+          "count_per_image": 30.0,
+          "ms_per_image": 0.15550547999999798
+        },
+        {
+          "name": "_ZN2at6native40_GLOBAL__N__27eda9f4_8_Shape_cu_85d9f36c30CatArrayBatchedCopy_vectorizedINS",
+          "count_per_image": 12.0,
+          "ms_per_image": 0.12787794999997304
+        },
+        {
+          "name": "sm86_xmma_fprop_implicit_gemm_indexed_tf32f32_tf32f32_f32_nhwckrsc_nchw_tilesize64x32x64_s",
+          "count_per_image": 6.0,
+          "ms_per_image": 0.10680364000001562
+        },
+        {
+          "name": "_ZN7cutlass7Kernel2I51cutlass_80_tensorop_s1688gemm_256x64_16x4_nn_align4EEvNT_6ParamsE",
+          "count_per_image": 3.0,
+          "ms_per_image": 0.07175519000000997
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1 @@
+[scores] done; mean pairwise KS: {'val:s_P3': 0.186, 'val:s_P4': 0.81, 'val:cbar_P3': 0.08, 'val:cbar_P4': 0.248, 'test:s_P3': 0.163, 'test:s_P4': 0.806, 'test:cbar_P3': 0.065, 'test:cbar_P4': 0.235}

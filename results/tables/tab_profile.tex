@@ -1,0 +1,12 @@
+\begin{tabular}{lccc}
+\toprule
+Quantity (100 test images, batch 1) & Full & P4 & Reduction \\
+\midrule
+CUDA kernels per image & 318.30 & 296.24 & 6.9\% \\
+summed CUDA kernel time per image (ms) & 15.71 & 14.97 & 4.7\% \\
+CPU time of the inference call (ms) & 6.34 & 6.01 & 5.2\% \\
+NMS (GPU events, ms) & 1.54 & 1.45 & 6.1\% \\
+wall-clock latency without profiler (ms) & 8.27 & 8.80 & -6.4\% \\
+GFLOPs (fused, executed) & 8.64 & 8.13 & 5.9\% \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,22 @@
+[skip] 01_calibration
+[skip] 02_cache
+[skip] 03_crosscheck
+[skip] 04_unit_tests
+[skip] 05_stage_timing_val
+[skip] 06_select
+[skip] 07_timing_test
+[skip] 08_analysis_scale
+[skip] 09_analysis_scores
+[skip] 10_ablations
+[skip] 11_stats
+[skip] 12_qualitative
+[skip] 13_profile
+[skip] 14_e9_img512_cache
+=== 14_e9_img512_time ===  2026-12-09T12:51:27
+=== 14_e9_img480_cache ===  2026-12-09T12:51:37
+=== 14_e9_img480_time ===  2026-12-09T12:51:41
+=== 14_e9_img416_cache ===  2026-12-09T13:47:45
+=== 14_e9_img416_time ===  2026-12-09T13:47:49
+=== 15_e9_fp16_cache ===  2026-12-09T14:44:34
+=== 15_e9_fp16_time ===  2026-12-09T14:44:40
+=== 16_e9_nop5 ===  2026-12-09T15:45:19

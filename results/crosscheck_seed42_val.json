@@ -1,0 +1,18 @@
+{
+  "seed": "42",
+  "split": "val",
+  "n_images": 588,
+  "suite_Full": {
+    "mAP50": 0.9018145487365589,
+    "mAP50-95": 0.5515703666028728
+  },
+  "ultralytics_val": {
+    "mAP50": 0.901955822769288,
+    "mAP50-95": 0.5518221773804044
+  },
+  "diff_pts": {
+    "mAP50": -0.014127403272912176,
+    "mAP50-95": -0.02518107775315581
+  },
+  "note": "val(): original-resolution matching; suite: 640 letterbox-frame matching"
+}

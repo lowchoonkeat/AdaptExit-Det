@@ -1,0 +1,7 @@
+# SKU-110K single-class YOLO format (converted by prepare_sku110k.py)
+path: data/SKU-110K  # run from the repository root; prepare_sku110k.py rewrites this with the local absolute path
+train: train.txt
+val: val.txt
+test: test.txt
+names:
+  0: object

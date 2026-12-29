@@ -1,0 +1,11 @@
+weights: weights/yolov8n.pt device: cuda
+(a) max|Full(stop-resume) - model(x)| = 0.000e+00 ; max|Full(independent) - model(x)| = 0.000e+00
+    max|P3(independent) - P3(stop-resume)| = 0.000e+00
+    max|P4(independent) - P4(stop-resume)| = 0.000e+00
+    anchor ranges (P3,P4,P5): [(0, 6400), (6400, 8000), (8000, 8400)]
+(b) P4 path, P5-anchor block (F5=0): max sigmoid score = 0.001394, #anchors with score>=0.001 = 344 / 400
+    P4 post-NMS boxes: with P5 anchors 173 (from P5: 173), P3+P4 anchors only 0
+    Full post-NMS boxes: 5 (from P3/P4/P5: 0/0/5)
+    P4-path P3/P4 anchor outputs == Full-path P3/P4 anchor outputs: True
+(c) head params: P3=8449, P4=16641, total=25090
+ALL TESTS PASSED

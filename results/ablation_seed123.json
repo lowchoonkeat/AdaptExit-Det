@@ -1,0 +1,334 @@
+{
+  "seed": "123",
+  "protocol": "validation: thresholds selected on SELECT half, numbers on REPORT half",
+  "n_select": 294,
+  "n_report": 294,
+  "latency_source": "measured-per-image:timing_stages_seed123_val.csv+mean",
+  "full_val_report_half": {
+    "mAP50": 0.9059930432906249,
+    "mAP50-95": 0.552327055112308
+  },
+  "fixed": {
+    "P3": {
+      "mAP50": 0.89988072472262,
+      "mAP50-95": 0.5453519113702919,
+      "latency_ms": 8.9363045897414,
+      "share": {
+        "P3": 1.0,
+        "P4": 0.0,
+        "Full": 0.0
+      }
+    },
+    "P4": {
+      "mAP50": 0.9056579661889476,
+      "mAP50-95": 0.5518953981018108,
+      "latency_ms": 8.621518189510407,
+      "share": {
+        "P3": 0.0,
+        "P4": 1.0,
+        "Full": 0.0
+      }
+    },
+    "Full": {
+      "mAP50": 0.9059930432906249,
+      "mAP50-95": 0.552327055112308,
+      "latency_ms": 9.01011836027638,
+      "share": {
+        "P3": 0.0,
+        "P4": 0.0,
+        "Full": 1.0
+      }
+    }
+  },
+  "configs": {
+    "default": {
+      "hidden": 128,
+      "weights": [
+        0.4,
+        0.3,
+        0.3
+      ],
+      "tau_p3": 0.85,
+      "tau_p4": 0.995,
+      "fallback_no_feasible_point": false,
+      "n_feasible_select": 10,
+      "mAP50": 0.9056906103396102,
+      "mAP50-95": 0.5520974946042323,
+      "share": {
+        "P3": 0.04081632653061224,
+        "P4": 0.0,
+        "Full": 0.9591836734693877
+      },
+      "latency_ms": 9.545504804809545,
+      "score_mean_P3": 0.4707776269508006,
+      "score_mean_P4": 0.5660272167653454,
+      "target_mean_P3": 0.4752195477485657,
+      "target_mean_P4": 0.6143666505813599,
+      "max_abs_diff_scores_vs_heads_pt": 1.1920928955078125e-07
+    },
+    "h32": {
+      "hidden": 32,
+      "weights": [
+        0.4,
+        0.3,
+        0.3
+      ],
+      "tau_p3": 0.91,
+      "tau_p4": 0.995,
+      "fallback_no_feasible_point": true,
+      "n_feasible_select": 0,
+      "mAP50": 0.9059323085374593,
+      "mAP50-95": 0.5522588771096087,
+      "share": {
+        "P3": 0.017006802721088437,
+        "P4": 0.0,
+        "Full": 0.9829931972789115
+      },
+      "latency_ms": 9.5529750143798,
+      "score_mean_P3": 0.4661827043687202,
+      "score_mean_P4": 0.5403679902253508,
+      "target_mean_P3": 0.4752195477485657,
+      "target_mean_P4": 0.6143666505813599
+    },
+    "h64": {
+      "hidden": 64,
+      "weights": [
+        0.4,
+        0.3,
+        0.3
+      ],
+      "tau_p3": 0.92,
+      "tau_p4": 0.995,
+      "fallback_no_feasible_point": true,
+      "n_feasible_select": 0,
+      "mAP50": 0.9059323085374593,
+      "mAP50-95": 0.5522588771096087,
+      "share": {
+        "P3": 0.017006802721088437,
+        "P4": 0.0,
+        "Full": 0.9829931972789115
+      },
+      "latency_ms": 9.5529750143798,
+      "score_mean_P3": 0.4618717332364244,
+      "score_mean_P4": 0.5559264692877021,
+      "target_mean_P3": 0.4752195477485657,
+      "target_mean_P4": 0.6143666505813599
+    },
+    "h256": {
+      "hidden": 256,
+      "weights": [
+        0.4,
+        0.3,
+        0.3
+      ],
+      "tau_p3": 0.85,
+      "tau_p4": 0.995,
+      "fallback_no_feasible_point": false,
+      "n_feasible_select": 10,
+      "mAP50": 0.9056875437778265,
+      "mAP50-95": 0.5520950611103277,
+      "share": {
+        "P3": 0.03741496598639456,
+        "P4": 0.0,
+        "Full": 0.9625850340136054
+      },
+      "latency_ms": 9.546571977605296,
+      "score_mean_P3": 0.4752255034107132,
+      "score_mean_P4": 0.5685737462980407,
+      "target_mean_P3": 0.4752195477485657,
+      "target_mean_P4": 0.6143666505813599
+    },
+    "linear": {
+      "hidden": 0,
+      "weights": [
+        0.4,
+        0.3,
+        0.3
+      ],
+      "tau_p3": 0.98,
+      "tau_p4": 0.995,
+      "fallback_no_feasible_point": true,
+      "n_feasible_select": 0,
+      "mAP50": 0.9059930432906249,
+      "mAP50-95": 0.552327055112308,
+      "share": {
+        "P3": 0.0,
+        "P4": 0.0,
+        "Full": 1.0
+      },
+      "latency_ms": 9.558310878358553,
+      "score_mean_P3": 0.46385580737169096,
+      "score_mean_P4": 0.6101513867881022,
+      "target_mean_P3": 0.4752195477485657,
+      "target_mean_P4": 0.6143666505813599
+    },
+    "w_conf": {
+      "hidden": 128,
+      "weights": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "tau_p3": 0.85,
+      "tau_p4": 0.995,
+      "fallback_no_feasible_point": false,
+      "n_feasible_select": 10,
+      "mAP50": 0.9056906103396102,
+      "mAP50-95": 0.5520974946042323,
+      "share": {
+        "P3": 0.04081632653061224,
+        "P4": 0.0,
+        "Full": 0.9591836734693877
+      },
+      "latency_ms": 9.545504804809545,
+      "score_mean_P3": 0.6064382248944571,
+      "score_mean_P4": 0.6261463938724428,
+      "target_mean_P3": 0.6360208988189697,
+      "target_mean_P4": 0.696755588054657
+    },
+    "w_count": {
+      "hidden": 128,
+      "weights": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "tau_p3": 0.85,
+      "tau_p4": 0.995,
+      "fallback_no_feasible_point": false,
+      "n_feasible_select": 70,
+      "mAP50": 0.9049868442597382,
+      "mAP50-95": 0.551244604836387,
+      "share": {
+        "P3": 0.1054421768707483,
+        "P4": 0.0,
+        "Full": 0.8945578231292517
+      },
+      "latency_ms": 9.525228521690284,
+      "score_mean_P3": 0.39205622423335684,
+      "score_mean_P4": 0.38613754713378823,
+      "target_mean_P3": 0.43563926219940186,
+      "target_mean_P4": 0.485223650932312
+    },
+    "w_iou": {
+      "hidden": 128,
+      "weights": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tau_p3": 0.98,
+      "tau_p4": 0.995,
+      "fallback_no_feasible_point": true,
+      "n_feasible_select": 0,
+      "mAP50": 0.9059930432906249,
+      "mAP50-95": 0.552327055112308,
+      "share": {
+        "P3": 0.0,
+        "P4": 0.0,
+        "Full": 1.0
+      },
+      "latency_ms": 9.558310878358553,
+      "score_mean_P3": 0.40758868833991135,
+      "score_mean_P4": 0.6508304602434846,
+      "target_mean_P3": 0.432090699672699,
+      "target_mean_P4": 0.6702779531478882
+    },
+    "w_50_50_0": {
+      "hidden": 128,
+      "weights": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "tau_p3": 0.85,
+      "tau_p4": 0.995,
+      "fallback_no_feasible_point": false,
+      "n_feasible_select": 70,
+      "mAP50": 0.9049505895482144,
+      "mAP50-95": 0.5512180667402768,
+      "share": {
+        "P3": 0.11564625850340136,
+        "P4": 0.0,
+        "Full": 0.8843537414965986
+      },
+      "latency_ms": 9.522027003303032,
+      "score_mean_P3": 0.4737121343492296,
+      "score_mean_P4": 0.5083639157467148,
+      "target_mean_P3": 0.49347174167633057,
+      "target_mean_P4": 0.5781859755516052
+    },
+    "w_50_0_50": {
+      "hidden": 128,
+      "weights": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "tau_p3": 0.98,
+      "tau_p4": 0.995,
+      "fallback_no_feasible_point": true,
+      "n_feasible_select": 0,
+      "mAP50": 0.9059930432906249,
+      "mAP50-95": 0.552327055112308,
+      "share": {
+        "P3": 0.0,
+        "P4": 0.0,
+        "Full": 1.0
+      },
+      "latency_ms": 9.558310878358553,
+      "score_mean_P3": 0.5122108706304817,
+      "score_mean_P4": 0.644838957154021,
+      "target_mean_P3": 0.534055769443512,
+      "target_mean_P4": 0.6835168600082397
+    },
+    "w_0_50_50": {
+      "hidden": 128,
+      "weights": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "tau_p3": 0.94,
+      "tau_p4": 0.995,
+      "fallback_no_feasible_point": true,
+      "n_feasible_select": 0,
+      "mAP50": 0.9060042386085774,
+      "mAP50-95": 0.5523155434710169,
+      "share": {
+        "P3": 0.01020408163265306,
+        "P4": 0.0,
+        "Full": 0.9897959183673469
+      },
+      "latency_ms": 9.555109359971302,
+      "score_mean_P3": 0.38277102096741195,
+      "score_mean_P4": 0.5243134383543008,
+      "target_mean_P3": 0.39864426851272583,
+      "target_mean_P4": 0.5637214183807373
+    },
+    "w_equal": {
+      "hidden": 128,
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "tau_p3": 0.85,
+      "tau_p4": 0.995,
+      "fallback_no_feasible_point": false,
+      "n_feasible_select": 10,
+      "mAP50": 0.9056906103396102,
+      "mAP50-95": 0.5520974946042323,
+      "share": {
+        "P3": 0.04081632653061224,
+        "P4": 0.0,
+        "Full": 0.9591836734693877
+      },
+      "latency_ms": 9.545504804809545,
+      "score_mean_P3": 0.45692737043208004,
+      "score_mean_P4": 0.5594288733261986,
+      "target_mean_P3": 0.461041122674942,
+      "target_mean_P4": 0.6056643128395081
+    }
+  }
+}

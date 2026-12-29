@@ -1,0 +1,24 @@
+{
+  "clocks": {
+    "before": {
+      "t": 1796763513.3888943,
+      "sm_mhz": 1500.0,
+      "mem_mhz": 5001.0,
+      "temp_c": 52.0,
+      "power_w": 39.34,
+      "util_pct": 21.0
+    },
+    "after": {
+      "t": 1796763597.9338546,
+      "sm_mhz": 1500.0,
+      "mem_mhz": 5001.0,
+      "temp_c": 56.0,
+      "power_w": 40.04,
+      "util_pct": 18.0
+    }
+  },
+  "passes": 3,
+  "warmup": 50,
+  "fp16": false,
+  "imgsz": 640
+}

@@ -1,0 +1,8 @@
+# as sku110k.yaml but without the 3 train images that Ultralytics imdecode cannot read (train_882, train_924, train_4222)
+# SKU-110K single-class YOLO format (converted by prepare_sku110k.py)
+path: data/SKU-110K  # run from the repository root
+train: train_nop5.txt
+val: val.txt
+test: test.txt
+names:
+  0: object

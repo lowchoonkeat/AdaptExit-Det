@@ -1,0 +1,110 @@
+{
+  "imgsz": 640,
+  "flops_definition": "2 x MACs counted by thop (conv/linear; BN counted only when unfused)",
+  "fused": {
+    "per_module_gflops": {
+      "0": 0.0884736,
+      "1": 0.2359296,
+      "2": 0.3670016,
+      "3": 0.2359296,
+      "4": 0.6291456,
+      "5": 0.2359296,
+      "6": 0.6291456,
+      "7": 0.2359296,
+      "8": 0.3670016,
+      "9": 0.131072,
+      "10": 0.0008192,
+      "11": 0.0,
+      "12": 0.4718592,
+      "13": 0.0016384,
+      "14": 0.0,
+      "15": 0.4718592,
+      "16": 0.1179648,
+      "17": 0.0,
+      "18": 0.393216,
+      "19": 0.1179648,
+      "20": 0.0,
+      "21": 0.393216
+    },
+    "detect_total_gflops": 3.5161728,
+    "detect_branch_gflops": {
+      "P3": 2.3242752,
+      "P4": 0.8464896,
+      "P5": 0.3443328
+    },
+    "paths": {
+      "P3": {
+        "executed_gflops": 7.617907199999999,
+        "executed_reduction_pct": 11.832520766020615,
+        "active_levels_only_gflops": 6.4260096,
+        "active_levels_reduction_pct": 25.62720270924903
+      },
+      "P4": {
+        "executed_gflops": 8.129088,
+        "executed_reduction_pct": 5.916260383010307,
+        "active_levels_only_gflops": 7.78368,
+        "active_levels_reduction_pct": 9.913913789348761
+      },
+      "Full": {
+        "executed_gflops": 8.6402688,
+        "executed_reduction_pct": 0.0,
+        "active_levels_only_gflops": 8.6391936,
+        "active_levels_reduction_pct": 0.012444057295979416
+      }
+    },
+    "whole_graph_thop_gflops": 8.6402688
+  },
+  "unfused": {
+    "per_module_gflops": {
+      "0": 0.1015808,
+      "1": 0.2424832,
+      "2": 0.3866624,
+      "3": 0.2392064,
+      "4": 0.6422528,
+      "5": 0.237568,
+      "6": 0.6356992,
+      "7": 0.2367488,
+      "8": 0.3694592,
+      "9": 0.1323008,
+      "10": 0.0008192,
+      "11": 0.0,
+      "12": 0.4767744,
+      "13": 0.0016384,
+      "14": 0.0,
+      "15": 0.4816896,
+      "16": 0.118784,
+      "17": 0.0,
+      "18": 0.3981312,
+      "19": 0.1183744,
+      "20": 0.0,
+      "21": 0.3956736
+    },
+    "detect_total_gflops": 3.5355264,
+    "detect_branch_gflops": {
+      "P3": 2.3390208,
+      "P4": 0.850176,
+      "P5": 0.3452544
+    },
+    "paths": {
+      "P3": {
+        "executed_gflops": 7.7204096,
+        "executed_reduction_pct": 11.78058829810108,
+        "active_levels_only_gflops": 6.523904,
+        "active_levels_reduction_pct": 25.452792960665562
+      },
+      "P4": {
+        "executed_gflops": 8.2373248,
+        "executed_reduction_pct": 5.873912719156483,
+        "active_levels_only_gflops": 7.8909952,
+        "active_levels_reduction_pct": 9.83134440347463
+      },
+      "Full": {
+        "executed_gflops": 8.7513728,
+        "executed_reduction_pct": 0.0,
+        "active_levels_only_gflops": 8.7502976,
+        "active_levels_reduction_pct": 0.012286072420553129
+      }
+    },
+    "whole_graph_thop_gflops": 8.7513728
+  }
+}

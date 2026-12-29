@@ -1,0 +1,95 @@
+{
+  "seed": "123",
+  "split": "val",
+  "n_images": 588,
+  "latency_source": "measured-per-image:timing_stages_seed123_val.csv",
+  "full": {
+    "map50": 0.9015390619324751,
+    "map5095": 0.5511528682251796
+  },
+  "rule": {
+    "max_drop_pts": 1.0,
+    "early_exit_range": [
+      0.05,
+      0.95
+    ]
+  },
+  "agreement": {
+    "own": {
+      "tau_p3": 0.98,
+      "tau_p4": 0.955,
+      "grid": "fine",
+      "map50": 0.9015690354553968,
+      "map5095": 0.5511569324317566,
+      "delta_map50_pts": 0.0029973522921666884,
+      "share": {
+        "P3": 0.003401360544217687,
+        "P4": 0.003401360544217687,
+        "Full": 0.9931972789115646
+      },
+      "early_exit": 0.006802721088435382,
+      "latency_ms": 9.556528565126984,
+      "feasible_count": 0,
+      "fallback_no_feasible_point": true,
+      "source_seed": "seed123"
+    },
+    "transferred": {
+      "tau_p3": 0.88,
+      "tau_p4": 0.995,
+      "grid": "transferred",
+      "map50": 0.9014001273084643,
+      "map5095": 0.5510263257185104,
+      "delta_map50_pts": -0.013893462401082246,
+      "share": {
+        "P3": 0.030612244897959183,
+        "P4": 0.0,
+        "Full": 0.9693877551020408
+      },
+      "early_exit": 0.030612244897959218,
+      "latency_ms": 9.551405265997005,
+      "feasible_count": -1,
+      "fallback_no_feasible_point": false,
+      "source_seed": "seed42",
+      "feasible_on_this_seed_val": false
+    }
+  },
+  "postnms": {
+    "own": {
+      "tau_p3": 0.08318,
+      "tau_p4": 0.18995,
+      "grid": "own20x20",
+      "map50": 0.8960202111050073,
+      "map5095": 0.5446503736709883,
+      "delta_map50_pts": -0.5518850827467836,
+      "share": {
+        "P3": 0.9489795918367347,
+        "P4": 0.0,
+        "Full": 0.05102040816326531
+      },
+      "early_exit": 0.9489795918367347,
+      "latency_ms": 9.359127039059706,
+      "feasible_count": 397,
+      "fallback_no_feasible_point": false,
+      "source_seed": "seed123"
+    },
+    "transferred": {
+      "tau_p3": 0.08228,
+      "tau_p4": 0.39288,
+      "grid": "transferred",
+      "map50": 0.8960254244614692,
+      "map5095": 0.5446592346374881,
+      "delta_map50_pts": -0.5513637471005972,
+      "share": {
+        "P3": 0.95578231292517,
+        "P4": 0.0,
+        "Full": 0.04421768707482993
+      },
+      "early_exit": 0.95578231292517,
+      "latency_ms": 9.303472107189206,
+      "feasible_count": -1,
+      "fallback_no_feasible_point": false,
+      "source_seed": "seed42",
+      "feasible_on_this_seed_val": false
+    }
+  }
+}

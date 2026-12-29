@@ -1,0 +1,40 @@
+sha256 fd40deee21044af97804d6583e62d43f7b317c46c70153a5fb427bd26438c226
+converted train: 8219 images
+converted val: 588 images
+converted test: 2936 images
+{
+  "train": {
+    "images_in_list": 8219,
+    "image_files_found": 8219,
+    "label_files_found": 8219,
+    "n_boxes": 1208482,
+    "area_fraction": {
+      "small_lt_32sq": 0.7097648123844625,
+      "medium_32sq_96sq": 0.29013092458141704,
+      "large_gt_96sq": 0.00010426303412049166
+    }
+  },
+  "val": {
+    "images_in_list": 588,
+    "image_files_found": 588,
+    "label_files_found": 588,
+    "n_boxes": 90968,
+    "area_fraction": {
+      "small_lt_32sq": 0.741128748570926,
+      "medium_32sq_96sq": 0.25878330841614633,
+      "large_gt_96sq": 8.79430129276229e-05
+    }
+  },
+  "test": {
+    "images_in_list": 2936,
+    "image_files_found": 2936,
+    "label_files_found": 2936,
+    "n_boxes": 431546,
+    "area_fraction": {
+      "small_lt_32sq": 0.7150639792745154,
+      "medium_32sq_96sq": 0.2847691787202291,
+      "large_gt_96sq": 0.00016684200525552318
+    }
+  }
+}
+exit 0

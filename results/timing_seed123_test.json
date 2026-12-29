@@ -1,0 +1,477 @@
+{
+  "modes": [
+    "Full",
+    "P3",
+    "P4",
+    "Adaptive_trans",
+    "Adaptive_own",
+    "PostNMS_trans",
+    "PostNMS_own"
+  ],
+  "thresholds": {
+    "Adaptive_trans": [
+      0.88,
+      0.995
+    ],
+    "Adaptive_own": [
+      0.98,
+      0.955
+    ],
+    "PostNMS_trans": [
+      0.08228,
+      0.39288
+    ],
+    "PostNMS_own": [
+      0.08318,
+      0.18995
+    ]
+  },
+  "passes": 3,
+  "warmup": 50,
+  "fp16": false,
+  "imgsz": 640,
+  "n_images": 2936,
+  "cudnn_benchmark": false,
+  "clocks": {
+    "passes": [
+      {
+        "pass": 0,
+        "before": {
+          "t": 1796765464.3526003,
+          "sm_mhz": 1500.0,
+          "mem_mhz": 5001.0,
+          "temp_c": 59.0,
+          "power_w": 42.45,
+          "util_pct": 41.0
+        },
+        "after": {
+          "t": 1796765964.3564322,
+          "sm_mhz": 1500.0,
+          "mem_mhz": 7301.0,
+          "temp_c": 60.0,
+          "power_w": 45.06,
+          "util_pct": 31.0
+        }
+      },
+      {
+        "pass": 1,
+        "before": {
+          "t": 1796765964.3970587,
+          "sm_mhz": 1500.0,
+          "mem_mhz": 7301.0,
+          "temp_c": 60.0,
+          "power_w": 45.06,
+          "util_pct": 31.0
+        },
+        "after": {
+          "t": 1796766463.592709,
+          "sm_mhz": 1500.0,
+          "mem_mhz": 5001.0,
+          "temp_c": 61.0,
+          "power_w": 43.87,
+          "util_pct": 13.0
+        }
+      },
+      {
+        "pass": 2,
+        "before": {
+          "t": 1796766463.6351395,
+          "sm_mhz": 1500.0,
+          "mem_mhz": 5001.0,
+          "temp_c": 61.0,
+          "power_w": 43.87,
+          "util_pct": 13.0
+        },
+        "after": {
+          "t": 1796766962.0385554,
+          "sm_mhz": 1500.0,
+          "mem_mhz": 5001.0,
+          "temp_c": 62.0,
+          "power_w": 45.08,
+          "util_pct": 34.0
+        }
+      }
+    ],
+    "samples": [
+      {
+        "pass": 0,
+        "img": 0,
+        "t": 1796765464.549452,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 5001.0,
+        "temp_c": 59.0,
+        "power_w": 41.44,
+        "util_pct": 6.0
+      },
+      {
+        "pass": 0,
+        "img": 250,
+        "t": 1796765507.9958453,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 5001.0,
+        "temp_c": 61.0,
+        "power_w": 43.66,
+        "util_pct": 38.0
+      },
+      {
+        "pass": 0,
+        "img": 500,
+        "t": 1796765550.8511071,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 5001.0,
+        "temp_c": 62.0,
+        "power_w": 43.42,
+        "util_pct": 11.0
+      },
+      {
+        "pass": 0,
+        "img": 750,
+        "t": 1796765593.50546,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 5001.0,
+        "temp_c": 53.0,
+        "power_w": 43.56,
+        "util_pct": 24.0
+      },
+      {
+        "pass": 0,
+        "img": 1000,
+        "t": 1796765636.310328,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 5001.0,
+        "temp_c": 47.0,
+        "power_w": 42.55,
+        "util_pct": 25.0
+      },
+      {
+        "pass": 0,
+        "img": 1250,
+        "t": 1796765678.8428435,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 7301.0,
+        "temp_c": 45.0,
+        "power_w": 43.19,
+        "util_pct": 33.0
+      },
+      {
+        "pass": 0,
+        "img": 1500,
+        "t": 1796765720.6074634,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 5001.0,
+        "temp_c": 44.0,
+        "power_w": 40.15,
+        "util_pct": 11.0
+      },
+      {
+        "pass": 0,
+        "img": 1750,
+        "t": 1796765762.345531,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 5001.0,
+        "temp_c": 47.0,
+        "power_w": 40.27,
+        "util_pct": 33.0
+      },
+      {
+        "pass": 0,
+        "img": 2000,
+        "t": 1796765805.0791593,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 7301.0,
+        "temp_c": 52.0,
+        "power_w": 43.47,
+        "util_pct": 24.0
+      },
+      {
+        "pass": 0,
+        "img": 2250,
+        "t": 1796765848.3841646,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 7301.0,
+        "temp_c": 55.0,
+        "power_w": 42.11,
+        "util_pct": 14.0
+      },
+      {
+        "pass": 0,
+        "img": 2500,
+        "t": 1796765890.75295,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 5001.0,
+        "temp_c": 57.0,
+        "power_w": 44.22,
+        "util_pct": 34.0
+      },
+      {
+        "pass": 0,
+        "img": 2750,
+        "t": 1796765933.065711,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 5001.0,
+        "temp_c": 59.0,
+        "power_w": 45.68,
+        "util_pct": 42.0
+      },
+      {
+        "pass": 1,
+        "img": 0,
+        "t": 1796765964.622804,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 5001.0,
+        "temp_c": 60.0,
+        "power_w": 44.57,
+        "util_pct": 0.0
+      },
+      {
+        "pass": 1,
+        "img": 250,
+        "t": 1796766007.599698,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 5001.0,
+        "temp_c": 62.0,
+        "power_w": 45.16,
+        "util_pct": 11.0
+      },
+      {
+        "pass": 1,
+        "img": 500,
+        "t": 1796766050.602077,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 5001.0,
+        "temp_c": 53.0,
+        "power_w": 43.06,
+        "util_pct": 34.0
+      },
+      {
+        "pass": 1,
+        "img": 750,
+        "t": 1796766093.0651276,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 7301.0,
+        "temp_c": 48.0,
+        "power_w": 41.92,
+        "util_pct": 32.0
+      },
+      {
+        "pass": 1,
+        "img": 1000,
+        "t": 1796766135.9519584,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 7301.0,
+        "temp_c": 46.0,
+        "power_w": 43.18,
+        "util_pct": 31.0
+      },
+      {
+        "pass": 1,
+        "img": 1250,
+        "t": 1796766178.5036218,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 7301.0,
+        "temp_c": 44.0,
+        "power_w": 43.15,
+        "util_pct": 34.0
+      },
+      {
+        "pass": 1,
+        "img": 1500,
+        "t": 1796766220.0638967,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 7301.0,
+        "temp_c": 46.0,
+        "power_w": 41.6,
+        "util_pct": 38.0
+      },
+      {
+        "pass": 1,
+        "img": 1750,
+        "t": 1796766261.9078586,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 5001.0,
+        "temp_c": 51.0,
+        "power_w": 42.55,
+        "util_pct": 22.0
+      },
+      {
+        "pass": 1,
+        "img": 2000,
+        "t": 1796766304.1805675,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 5001.0,
+        "temp_c": 54.0,
+        "power_w": 43.67,
+        "util_pct": 37.0
+      },
+      {
+        "pass": 1,
+        "img": 2250,
+        "t": 1796766347.1891453,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 5001.0,
+        "temp_c": 57.0,
+        "power_w": 42.92,
+        "util_pct": 22.0
+      },
+      {
+        "pass": 1,
+        "img": 2500,
+        "t": 1796766389.8780465,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 7301.0,
+        "temp_c": 59.0,
+        "power_w": 44.67,
+        "util_pct": 11.0
+      },
+      {
+        "pass": 1,
+        "img": 2750,
+        "t": 1796766432.2668645,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 7301.0,
+        "temp_c": 60.0,
+        "power_w": 44.74,
+        "util_pct": 32.0
+      },
+      {
+        "pass": 2,
+        "img": 0,
+        "t": 1796766463.8491387,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 5001.0,
+        "temp_c": 61.0,
+        "power_w": 43.87,
+        "util_pct": 13.0
+      },
+      {
+        "pass": 2,
+        "img": 250,
+        "t": 1796766506.6322358,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 5001.0,
+        "temp_c": 55.0,
+        "power_w": 43.84,
+        "util_pct": 10.0
+      },
+      {
+        "pass": 2,
+        "img": 500,
+        "t": 1796766549.4357321,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 7301.0,
+        "temp_c": 49.0,
+        "power_w": 42.2,
+        "util_pct": 41.0
+      },
+      {
+        "pass": 2,
+        "img": 750,
+        "t": 1796766591.9373586,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 5001.0,
+        "temp_c": 45.0,
+        "power_w": 41.99,
+        "util_pct": 29.0
+      },
+      {
+        "pass": 2,
+        "img": 1000,
+        "t": 1796766634.4484854,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 5001.0,
+        "temp_c": 45.0,
+        "power_w": 41.08,
+        "util_pct": 28.0
+      },
+      {
+        "pass": 2,
+        "img": 1250,
+        "t": 1796766677.166243,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 7301.0,
+        "temp_c": 45.0,
+        "power_w": 42.74,
+        "util_pct": 35.0
+      },
+      {
+        "pass": 2,
+        "img": 1500,
+        "t": 1796766718.799097,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 7301.0,
+        "temp_c": 50.0,
+        "power_w": 42.72,
+        "util_pct": 23.0
+      },
+      {
+        "pass": 2,
+        "img": 1750,
+        "t": 1796766760.517722,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 5001.0,
+        "temp_c": 54.0,
+        "power_w": 42.72,
+        "util_pct": 39.0
+      },
+      {
+        "pass": 2,
+        "img": 2000,
+        "t": 1796766802.906503,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 7301.0,
+        "temp_c": 56.0,
+        "power_w": 42.76,
+        "util_pct": 35.0
+      },
+      {
+        "pass": 2,
+        "img": 2250,
+        "t": 1796766845.9582548,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 5001.0,
+        "temp_c": 59.0,
+        "power_w": 43.0,
+        "util_pct": 32.0
+      },
+      {
+        "pass": 2,
+        "img": 2500,
+        "t": 1796766888.4915743,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 5001.0,
+        "temp_c": 60.0,
+        "power_w": 44.62,
+        "util_pct": 36.0
+      },
+      {
+        "pass": 2,
+        "img": 2750,
+        "t": 1796766930.7597911,
+        "sm_mhz": 1500.0,
+        "mem_mhz": 5001.0,
+        "temp_c": 61.0,
+        "power_w": 45.35,
+        "util_pct": 37.0
+      }
+    ],
+    "stage_unstable_Adaptive_trans": 0,
+    "stage_unstable_Adaptive_own": 0,
+    "stage_unstable_PostNMS_trans": 0,
+    "stage_unstable_PostNMS_own": 0,
+    "route_mismatch_vs_cache_Adaptive_trans": 0,
+    "route_mismatch_vs_cache_Adaptive_own": 0,
+    "route_mismatch_vs_cache_PostNMS_trans": 0,
+    "route_mismatch_vs_cache_PostNMS_own": 0
+  },
+  "mean_ms": {
+    "Full": 8.204641077521241,
+    "P3": 7.968640429229787,
+    "P4": 7.834952384620785,
+    "Adaptive_trans": 8.759296765330195,
+    "Adaptive_own": 8.808595265074041,
+    "PostNMS_trans": 8.382363895405394,
+    "PostNMS_own": 8.412395504708352,
+    "e2e_Full": 39.22322135509375,
+    "e2e_P4": 38.76953732970295
+  }
+}

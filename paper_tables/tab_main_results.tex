@@ -1,0 +1,13 @@
+\begin{tabular}{lcccc}
+\toprule
+Inference mode & mAP@0.5 & mAP@0.5:0.95 & Latency (ms) & Early exits \\
+\midrule
+Full (P3+P4+P5) & 90.56 $\pm$ 0.04 & 55.69 $\pm$ 0.08 & 8.38 $\pm$ 0.17 & 0.0 $\pm$ 0.0\% \\
+Fixed P3 exit & 90.01 $\pm$ 0.14 & 55.01 $\pm$ 0.08 & 7.93 $\pm$ 0.10 & 100.0 $\pm$ 0.0\% \\
+Fixed P4 exit & 90.55 $\pm$ 0.05 & 55.63 $\pm$ 0.06 & 7.82 $\pm$ 0.15 & 100.0 $\pm$ 0.0\% \\
+Adaptive (agreement), transferred thr. & 90.54 $\pm$ 0.04 & 55.65 $\pm$ 0.07 & 8.93 $\pm$ 0.19 & 3.5 $\pm$ 2.2\% \\
+Adaptive (agreement), own-seed thr. & 90.53 $\pm$ 0.06 & 55.63 $\pm$ 0.10 & 8.77 $\pm$ 0.26 & 26.6 $\pm$ 38.3\% \\
+Post-NMS gating, transferred thr. & 90.09 $\pm$ 0.16 & 55.05 $\pm$ 0.09 & 8.41 $\pm$ 0.16 & 94.6 $\pm$ 1.1\% \\
+Post-NMS gating, own-seed thr. & 90.09 $\pm$ 0.15 & 55.05 $\pm$ 0.09 & 8.41 $\pm$ 0.10 & 94.8 $\pm$ 0.2\% \\
+\bottomrule
+\end{tabular}

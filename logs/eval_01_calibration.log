@@ -1,0 +1,29 @@
+[calib] runs/seed42/heads.pt exists -- skip
+[calib] runs/seed123/heads.pt exists -- skip
+[calib] .venv/Scripts/python.exe code/adaptexit/calibrate.py --seed 456 --name seed456 --n 512 --epochs 3 --runs-root runs
+python.exe : Corrupt JPEG data: 2464 extraneous bytes before marker 0xd9
+At code/run_all.ps1:27 char:5
++     & $py @pyArgs *>> $log
++     ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Corrupt JPEG da...ore marker 0xd9:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Corrupt JPEG data: 10773 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 784 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+precompute 40.9s; target mean a_P3=0.4983 a_P4=0.9856
+{'epoch': 1, 'bce_P3': 0.6833570262533613, 'bce_P4': 0.09155822058164631}
+{'epoch': 2, 'bce_P3': 0.6256877617852297, 'bce_P4': 0.07553654950243072}
+{'epoch': 3, 'bce_P3': 0.5868386263609864, 'bce_P4': 0.07552405494061531}
+{'score_P3_mean': 0.4450821876525879, 'score_P4_mean': 0.9865522384643555, 'mae_P3': 0.15008053183555603, 'mae_P4': 0.003396687563508749}
+saved runs/seed456/heads.pt
+[calib] .venv/Scripts/python.exe code/adaptexit/calibrate.py --seed 789 --name seed789 --n 512 --epochs 3 --runs-root runs
+precompute 39.8s; target mean a_P3=0.4949 a_P4=0.9850
+{'epoch': 1, 'bce_P3': 0.677240650926251, 'bce_P4': 0.09504362023290014}
+{'epoch': 2, 'bce_P3': 0.6175484361010604, 'bce_P4': 0.07802777185133891}
+{'epoch': 3, 'bce_P3': 0.5900875298248138, 'bce_P4': 0.07802757485478651}
+{'score_P3_mean': 0.46482425928115845, 'score_P4_mean': 0.9863928556442261, 'mae_P3': 0.1376326084136963, 'mae_P4': 0.0033685751259326935}
+saved runs/seed789/heads.pt
+[calib] runs/seed1024/heads.pt exists -- skip

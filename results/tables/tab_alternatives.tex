@@ -1,0 +1,15 @@
+\begin{tabular}{lccc}
+\toprule
+Variant (test) & mAP@0.5 & mAP@0.5:0.95 & Latency (ms) \\
+\midrule
+Full, 640 (baseline) & 90.56 $\pm$ 0.04 & 55.69 $\pm$ 0.08 & 8.38 $\pm$ 0.17 \\
+P4 exit, 640 & 90.55 $\pm$ 0.05 & 55.63 $\pm$ 0.06 & 7.82 $\pm$ 0.15 \\
+Full, 512 & 88.33 $\pm$ 0.02 & 53.09 $\pm$ 0.08 & 9.31 $\pm$ 0.23 \\
+Full, 480 & 87.41 $\pm$ 0.13 & 52.06 $\pm$ 0.07 & 9.30 $\pm$ 0.14 \\
+Full, 416 & 84.81 $\pm$ 0.04 & 49.25 $\pm$ 0.12 & 9.59 $\pm$ 0.26 \\
+Full, 640 FP16 & 90.54 $\pm$ 0.05 & 55.59 $\pm$ 0.08 & 10.95 $\pm$ 0.01 \\
+P4 exit, 640 FP16 & 90.54 $\pm$ 0.05 & 55.54 $\pm$ 0.06 & 10.23 $\pm$ 0.14 \\
+Native two-scale (no P5), fine-tuned & 90.70 $\pm$ 0.03 & 55.78 $\pm$ 0.04 & 7.98 $\pm$ 0.15 \\
+  (same run) Full / P4 of the source model & 90.55 $\pm$ 0.06 / 90.54 $\pm$ 0.06 &  & 9.10 $\pm$ 0.17 / 8.60 $\pm$ 0.18 \\
+\bottomrule
+\end{tabular}

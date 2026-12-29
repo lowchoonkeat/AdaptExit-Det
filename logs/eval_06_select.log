@@ -1,0 +1,18 @@
+[select] seed42: val Full mAP50=0.9018; latency source: measured-per-image:timing_stages_seed42_val.csv
+[select] seed123: val Full mAP50=0.9015; latency source: measured-per-image:timing_stages_seed123_val.csv
+  WARNING: no feasible grid point (agreement own); fallback = smallest mAP drop
+[select] seed456: val Full mAP50=0.9008; latency source: measured-per-image:timing_stages_seed456_val.csv
+[select] seed789: val Full mAP50=0.9029; latency source: measured-per-image:timing_stages_seed789_val.csv
+[select] seed1024: val Full mAP50=0.9013; latency source: measured-per-image:timing_stages_seed1024_val.csv
+[select] transferred agreement thresholds from seed42: (0.88, 0.995) (feasible coarse points: 4)
+[select] transferred post-NMS thresholds from seed42: (0.08228, 0.39288)
+[select] seed42  agreement own 0.85/0.985 shares {'P3': 0.11394557823129252, 'P4': 0.1445578231292517, 'Full': 0.7414965986394558}  | transferred 0.88/0.995 shares {'P3': 0.06972789115646258, 'P4': 0.0, 'Full': 0.9302721088435374}
+          postnms   own 0.0823/0.3929  transferred 0.0823/0.3929
+[select] seed123  agreement own 0.98/0.955 shares {'P3': 0.003401360544217687, 'P4': 0.003401360544217687, 'Full': 0.9931972789115646}  | transferred 0.88/0.995 shares {'P3': 0.030612244897959183, 'P4': 0.0, 'Full': 0.9693877551020408}
+          postnms   own 0.0832/0.1900  transferred 0.0823/0.3929
+[select] seed456  agreement own 0.85/0.985 shares {'P3': 0.017006802721088437, 'P4': 0.9217687074829932, 'Full': 0.061224489795918366}  | transferred 0.88/0.995 shares {'P3': 0.006802721088435374, 'P4': 0.0, 'Full': 0.9931972789115646}
+          postnms   own 0.0817/0.3789  transferred 0.0823/0.3929
+[select] seed789  agreement own 0.85/0.99 shares {'P3': 0.04421768707482993, 'P4': 0.011904761904761904, 'Full': 0.9438775510204082}  | transferred 0.88/0.995 shares {'P3': 0.025510204081632654, 'P4': 0.0, 'Full': 0.9744897959183674}
+          postnms   own 0.0801/0.3846  transferred 0.0823/0.3929
+[select] seed1024  agreement own 0.85/0.985 shares {'P3': 0.0663265306122449, 'P4': 0.05612244897959184, 'Full': 0.8775510204081632}  | transferred 0.88/0.995 shares {'P3': 0.04591836734693878, 'P4': 0.0, 'Full': 0.9540816326530612}
+          postnms   own 0.0843/0.3830  transferred 0.0823/0.3929

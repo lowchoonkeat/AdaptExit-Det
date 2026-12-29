@@ -1,0 +1,276 @@
+python.exe : Corrupt JPEG data: 786 extraneous bytes before marker 0xd9
+At code/run_all.ps1:27 char:5
++     & $py @pyArgs *>> $log
++     ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Corrupt JPEG da...ore marker 0xd9:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[cache] seed42 val: 100/588  7s
+[cache] seed42 val: 200/588  14s
+Corrupt JPEG data: 305 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+[cache] seed42 val: 300/588  21s
+Corrupt JPEG data: 366 extraneous bytes before marker 0xd9
+[cache] seed42 val: 400/588  28s
+[cache] seed42 val: 500/588  35s
+[cache] seed42 val: 588/588  41s
+[cache] saved runs/seed42/cache_val.pkl  mAP50 Full=0.9018 P4=0.9017 P3=0.8957
+[cache] seed42 test: 100/2936  7s
+[cache] seed42 test: 200/2936  14s
+[cache] seed42 test: 300/2936  21s
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+[cache] seed42 test: 400/2936  28s
+[cache] seed42 test: 500/2936  35s
+[cache] seed42 test: 600/2936  42s
+[cache] seed42 test: 700/2936  49s
+[cache] seed42 test: 800/2936  56s
+[cache] seed42 test: 900/2936  63s
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+[cache] seed42 test: 1000/2936  70s
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+[cache] seed42 test: 1100/2936  77s
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+[cache] seed42 test: 1200/2936  83s
+[cache] seed42 test: 1300/2936  90s
+Corrupt JPEG data: premature end of data segment
+[cache] seed42 test: 1400/2936  97s
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+[cache] seed42 test: 1500/2936  104s
+[cache] seed42 test: 1600/2936  112s
+[cache] seed42 test: 1700/2936  120s
+Corrupt JPEG data: premature end of data segment
+[cache] seed42 test: 1800/2936  128s
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+[cache] seed42 test: 1900/2936  136s
+[cache] seed42 test: 2000/2936  144s
+Corrupt JPEG data: premature end of data segment
+[cache] seed42 test: 2100/2936  152s
+[cache] seed42 test: 2200/2936  161s
+[cache] seed42 test: 2300/2936  169s
+[cache] seed42 test: 2400/2936  177s
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+[cache] seed42 test: 2500/2936  185s
+[cache] seed42 test: 2600/2936  193s
+[cache] seed42 test: 2700/2936  201s
+[cache] seed42 test: 2800/2936  209s
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+[cache] seed42 test: 2900/2936  217s
+[cache] seed42 test: 2936/2936  220s
+Corrupt JPEG data: 786 extraneous bytes before marker 0xd9
+[cache] saved runs/seed42/cache_test.pkl  mAP50 Full=0.9054 P4=0.9054 P3=0.8993
+[cache] seed123 val: 100/588  7s
+[cache] seed123 val: 200/588  15s
+Corrupt JPEG data: 305 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+[cache] seed123 val: 300/588  22s
+Corrupt JPEG data: 366 extraneous bytes before marker 0xd9
+[cache] seed123 val: 400/588  29s
+[cache] seed123 val: 500/588  36s
+[cache] seed123 val: 588/588  43s
+[cache] saved runs/seed123/cache_val.pkl  mAP50 Full=0.9015 P4=0.9012 P3=0.8959
+[cache] seed123 test: 100/2936  7s
+[cache] seed123 test: 200/2936  15s
+[cache] seed123 test: 300/2936  22s
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+[cache] seed123 test: 400/2936  29s
+[cache] seed123 test: 500/2936  36s
+[cache] seed123 test: 600/2936  43s
+[cache] seed123 test: 700/2936  51s
+[cache] seed123 test: 800/2936  58s
+[cache] seed123 test: 900/2936  65s
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+[cache] seed123 test: 1000/2936  72s
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+[cache] seed123 test: 1100/2936  79s
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+[cache] seed123 test: 1200/2936  86s
+[cache] seed123 test: 1300/2936  93s
+Corrupt JPEG data: premature end of data segment
+[cache] seed123 test: 1400/2936  100s
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+[cache] seed123 test: 1500/2936  107s
+[cache] seed123 test: 1600/2936  114s
+[cache] seed123 test: 1700/2936  122s
+Corrupt JPEG data: premature end of data segment
+[cache] seed123 test: 1800/2936  128s
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+[cache] seed123 test: 1900/2936  136s
+[cache] seed123 test: 2000/2936  143s
+Corrupt JPEG data: premature end of data segment
+[cache] seed123 test: 2100/2936  150s
+[cache] seed123 test: 2200/2936  157s
+[cache] seed123 test: 2300/2936  165s
+[cache] seed123 test: 2400/2936  172s
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+[cache] seed123 test: 2500/2936  179s
+[cache] seed123 test: 2600/2936  186s
+[cache] seed123 test: 2700/2936  193s
+[cache] seed123 test: 2800/2936  200s
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+[cache] seed123 test: 2900/2936  207s
+[cache] seed123 test: 2936/2936  210s
+Corrupt JPEG data: 786 extraneous bytes before marker 0xd9
+[cache] saved runs/seed123/cache_test.pkl  mAP50 Full=0.9060 P4=0.9060 P3=0.8998
+[cache] seed456 val: 100/588  7s
+[cache] seed456 val: 200/588  14s
+Corrupt JPEG data: 305 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+[cache] seed456 val: 300/588  21s
+Corrupt JPEG data: 366 extraneous bytes before marker 0xd9
+[cache] seed456 val: 400/588  28s
+[cache] seed456 val: 500/588  35s
+[cache] seed456 val: 588/588  41s
+[cache] saved runs/seed456/cache_val.pkl  mAP50 Full=0.9008 P4=0.9005 P3=0.8952
+[cache] seed456 test: 100/2936  7s
+[cache] seed456 test: 200/2936  14s
+[cache] seed456 test: 300/2936  21s
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+[cache] seed456 test: 400/2936  28s
+[cache] seed456 test: 500/2936  35s
+[cache] seed456 test: 600/2936  42s
+[cache] seed456 test: 700/2936  49s
+[cache] seed456 test: 800/2936  56s
+[cache] seed456 test: 900/2936  63s
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+[cache] seed456 test: 1000/2936  70s
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+[cache] seed456 test: 1100/2936  77s
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+[cache] seed456 test: 1200/2936  83s
+[cache] seed456 test: 1300/2936  90s
+Corrupt JPEG data: premature end of data segment
+[cache] seed456 test: 1400/2936  97s
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+[cache] seed456 test: 1500/2936  103s
+[cache] seed456 test: 1600/2936  110s
+[cache] seed456 test: 1700/2936  117s
+Corrupt JPEG data: premature end of data segment
+[cache] seed456 test: 1800/2936  124s
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+[cache] seed456 test: 1900/2936  131s
+[cache] seed456 test: 2000/2936  138s
+Corrupt JPEG data: premature end of data segment
+[cache] seed456 test: 2100/2936  145s
+[cache] seed456 test: 2200/2936  152s
+[cache] seed456 test: 2300/2936  159s
+[cache] seed456 test: 2400/2936  166s
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+[cache] seed456 test: 2500/2936  173s
+[cache] seed456 test: 2600/2936  180s
+[cache] seed456 test: 2700/2936  186s
+[cache] seed456 test: 2800/2936  193s
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+[cache] seed456 test: 2900/2936  200s
+[cache] seed456 test: 2936/2936  202s
+Corrupt JPEG data: 786 extraneous bytes before marker 0xd9
+[cache] saved runs/seed456/cache_test.pkl  mAP50 Full=0.9049 P4=0.9048 P3=0.8991
+[cache] seed789 val: 100/588  7s
+[cache] seed789 val: 200/588  14s
+Corrupt JPEG data: 305 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+[cache] seed789 val: 300/588  21s
+Corrupt JPEG data: 366 extraneous bytes before marker 0xd9
+[cache] seed789 val: 400/588  28s
+[cache] seed789 val: 500/588  35s
+[cache] seed789 val: 588/588  41s
+[cache] saved runs/seed789/cache_val.pkl  mAP50 Full=0.9029 P4=0.9027 P3=0.8970
+[cache] seed789 test: 100/2936  7s
+[cache] seed789 test: 200/2936  14s
+[cache] seed789 test: 300/2936  21s
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+[cache] seed789 test: 400/2936  28s
+[cache] seed789 test: 500/2936  35s
+[cache] seed789 test: 600/2936  42s
+[cache] seed789 test: 700/2936  49s
+[cache] seed789 test: 800/2936  56s
+[cache] seed789 test: 900/2936  63s
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+[cache] seed789 test: 1000/2936  70s
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+[cache] seed789 test: 1100/2936  77s
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+[cache] seed789 test: 1200/2936  83s
+[cache] seed789 test: 1300/2936  90s
+Corrupt JPEG data: premature end of data segment
+[cache] seed789 test: 1400/2936  97s
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+[cache] seed789 test: 1500/2936  104s
+[cache] seed789 test: 1600/2936  111s
+[cache] seed789 test: 1700/2936  118s
+Corrupt JPEG data: premature end of data segment
+[cache] seed789 test: 1800/2936  124s
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+[cache] seed789 test: 1900/2936  131s
+[cache] seed789 test: 2000/2936  138s
+Corrupt JPEG data: premature end of data segment
+[cache] seed789 test: 2100/2936  145s
+[cache] seed789 test: 2200/2936  152s
+[cache] seed789 test: 2300/2936  159s
+[cache] seed789 test: 2400/2936  166s
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+[cache] seed789 test: 2500/2936  173s
+[cache] seed789 test: 2600/2936  179s
+[cache] seed789 test: 2700/2936  186s
+[cache] seed789 test: 2800/2936  193s
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+[cache] seed789 test: 2900/2936  200s
+[cache] seed789 test: 2936/2936  202s
+[cache] saved runs/seed789/cache_test.pkl  mAP50 Full=0.9057 P4=0.9057 P3=0.9025
+[cache] runs/seed1024/cache_val.pkl exists -- skip
+[cache] seed1024 test: 100/2936  7s
+[cache] seed1024 test: 200/2936  14s
+[cache] seed1024 test: 300/2936  21s
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+[cache] seed1024 test: 400/2936  28s
+[cache] seed1024 test: 500/2936  35s
+[cache] seed1024 test: 600/2936  42s
+[cache] seed1024 test: 700/2936  49s
+[cache] seed1024 test: 800/2936  56s
+[cache] seed1024 test: 900/2936  63s
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+[cache] seed1024 test: 1000/2936  69s
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+[cache] seed1024 test: 1100/2936  76s
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+[cache] seed1024 test: 1200/2936  83s
+[cache] seed1024 test: 1300/2936  90s
+Corrupt JPEG data: premature end of data segment
+[cache] seed1024 test: 1400/2936  96s
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+[cache] seed1024 test: 1500/2936  103s
+[cache] seed1024 test: 1600/2936  110s
+[cache] seed1024 test: 1700/2936  117s
+Corrupt JPEG data: premature end of data segment
+[cache] seed1024 test: 1800/2936  124s
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+[cache] seed1024 test: 1900/2936  131s
+[cache] seed1024 test: 2000/2936  137s
+Corrupt JPEG data: premature end of data segment
+[cache] seed1024 test: 2100/2936  144s
+[cache] seed1024 test: 2200/2936  151s
+[cache] seed1024 test: 2300/2936  158s
+[cache] seed1024 test: 2400/2936  165s
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+[cache] seed1024 test: 2500/2936  171s
+[cache] seed1024 test: 2600/2936  178s
+[cache] seed1024 test: 2700/2936  185s
+[cache] seed1024 test: 2800/2936  192s
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+[cache] seed1024 test: 2900/2936  199s
+[cache] seed1024 test: 2936/2936  201s
+[cache] saved runs/seed1024/cache_test.pkl  mAP50 Full=0.9059 P4=0.9058 P3=0.9000

@@ -1,0 +1,398 @@
+[time] SM clock lock OK: sm=1500.0 MHz (target 1500)
+python.exe : Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+At code/run_all.ps1:28 char:5
++     & $py @pyArgs *>> $log
++     ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Corrupt JPEG da...ore marker 0xd9:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+[time] seed42 test pass 1/3  mean ms: Full=11.35 P4=10.59
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+[time] seed42 test pass 2/3  mean ms: Full=11.28 P4=10.49
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+[time] seed42 test pass 3/3  mean ms: Full=11.37 P4=10.50
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+[time] saved results/timing_seed42_test_fp16.csv
+[time] seed123 test pass 1/3  mean ms: Full=11.39 P4=10.78
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+[time] seed123 test pass 2/3  mean ms: Full=11.35 P4=10.73
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+[time] seed123 test pass 3/3  mean ms: Full=11.36 P4=10.76
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+[time] saved results/timing_seed123_test_fp16.csv
+[time] seed456 test pass 1/3  mean ms: Full=11.38 P4=10.51
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+[time] seed456 test pass 2/3  mean ms: Full=11.25 P4=10.45
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 1514 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 555 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 845 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 166 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 327 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 358 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 70 extraneous bytes before marker 0xd9
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 35 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 935 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+Corrupt JPEG data: 241 extraneous bytes before marker 0xd9
+[time] seed456 test pass 3/3  mean ms: Full=11.38 P4=10.54
+[time] saved results/timing_seed456_test_fp16.csv
+[time] SM clock unlocked (nvidia-smi -rgc)

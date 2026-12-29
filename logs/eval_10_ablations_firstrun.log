@@ -1,0 +1,60 @@
+[ablation] seed42 default    tau=(0.850,0.985) mAP50=0.9052 shares P3/P4/Full=0.13/0.17/0.71 lat=9.40ms
+[ablation] seed42 h32        tau=(0.850,0.985) mAP50=0.9057 shares P3/P4/Full=0.06/0.47/0.47 lat=9.25ms
+[ablation] seed42 h64        tau=(0.850,0.985) mAP50=0.9053 shares P3/P4/Full=0.11/0.23/0.65 lat=9.36ms
+[ablation] seed42 h256       tau=(0.850,0.985) mAP50=0.9052 shares P3/P4/Full=0.12/0.17/0.71 lat=9.40ms
+[ablation] seed42 linear     tau=(0.980,0.985) mAP50=0.9062 shares P3/P4/Full=0.00/0.92/0.08 lat=9.01ms
+[ablation] seed42 w_conf     tau=(0.980,0.995) mAP50=0.9061 shares P3/P4/Full=0.00/1.00/0.00 lat=8.96ms FALLBACK
+[ablation] seed42 w_count    tau=(0.980,0.950) mAP50=0.9061 shares P3/P4/Full=0.02/0.59/0.39 lat=9.20ms
+[ablation] seed42 w_iou      tau=(0.980,0.995) mAP50=0.9062 shares P3/P4/Full=0.00/0.81/0.19 lat=9.08ms
+[ablation] seed42 w_50_50_0  tau=(0.980,0.975) mAP50=0.9062 shares P3/P4/Full=0.01/0.56/0.43 lat=9.22ms
+[ablation] seed42 w_50_0_50  tau=(0.980,0.995) mAP50=0.9062 shares P3/P4/Full=0.00/0.93/0.07 lat=9.00ms FALLBACK
+[ablation] seed42 w_0_50_50  tau=(0.850,0.975) mAP50=0.9053 shares P3/P4/Full=0.11/0.20/0.69 lat=9.39ms
+[ablation] seed42 w_equal    tau=(0.850,0.985) mAP50=0.9052 shares P3/P4/Full=0.12/0.03/0.85 lat=9.48ms
+[ablation] seed123 default    tau=(0.850,0.995) mAP50=0.9057 shares P3/P4/Full=0.04/0.00/0.96 lat=9.55ms
+[ablation] seed123 h32        tau=(0.910,0.995) mAP50=0.9059 shares P3/P4/Full=0.02/0.00/0.98 lat=9.55ms FALLBACK
+[ablation] seed123 h64        tau=(0.920,0.995) mAP50=0.9059 shares P3/P4/Full=0.02/0.00/0.98 lat=9.55ms FALLBACK
+[ablation] seed123 h256       tau=(0.850,0.995) mAP50=0.9057 shares P3/P4/Full=0.04/0.00/0.96 lat=9.55ms
+[ablation] seed123 linear     tau=(0.980,0.995) mAP50=0.9060 shares P3/P4/Full=0.00/0.00/1.00 lat=9.56ms FALLBACK
+[ablation] seed123 w_conf     tau=(0.850,0.995) mAP50=0.9057 shares P3/P4/Full=0.04/0.00/0.96 lat=9.55ms
+[ablation] seed123 w_count    tau=(0.850,0.995) mAP50=0.9050 shares P3/P4/Full=0.11/0.00/0.89 lat=9.53ms
+[ablation] seed123 w_iou      tau=(0.980,0.995) mAP50=0.9060 shares P3/P4/Full=0.00/0.00/1.00 lat=9.56ms FALLBACK
+[ablation] seed123 w_50_50_0  tau=(0.850,0.995) mAP50=0.9050 shares P3/P4/Full=0.12/0.00/0.88 lat=9.52ms
+[ablation] seed123 w_50_0_50  tau=(0.980,0.995) mAP50=0.9060 shares P3/P4/Full=0.00/0.00/1.00 lat=9.56ms FALLBACK
+[ablation] seed123 w_0_50_50  tau=(0.940,0.995) mAP50=0.9060 shares P3/P4/Full=0.01/0.00/0.99 lat=9.56ms FALLBACK
+[ablation] seed123 w_equal    tau=(0.850,0.995) mAP50=0.9057 shares P3/P4/Full=0.04/0.00/0.96 lat=9.55ms
+[ablation] seed456 default    tau=(0.980,0.985) mAP50=0.9049 shares P3/P4/Full=0.00/0.92/0.08 lat=9.04ms
+[ablation] seed456 h32        tau=(0.980,0.985) mAP50=0.9050 shares P3/P4/Full=0.00/0.85/0.15 lat=9.08ms
+[ablation] seed456 h64        tau=(0.980,0.985) mAP50=0.9050 shares P3/P4/Full=0.00/0.88/0.12 lat=9.06ms
+[ablation] seed456 h256       tau=(0.850,0.990) mAP50=0.9050 shares P3/P4/Full=0.02/0.04/0.94 lat=9.55ms
+[ablation] seed456 linear     tau=(0.980,0.985) mAP50=0.9051 shares P3/P4/Full=0.00/0.63/0.37 lat=9.21ms
+[ablation] seed456 w_conf     tau=(0.890,0.995) mAP50=0.9048 shares P3/P4/Full=0.01/0.99/0.00 lat=8.99ms FALLBACK
+[ablation] seed456 w_count    tau=(0.980,0.955) mAP50=0.9049 shares P3/P4/Full=0.01/0.88/0.11 lat=9.06ms
+[ablation] seed456 w_iou      tau=(0.980,0.990) mAP50=0.9050 shares P3/P4/Full=0.00/0.90/0.10 lat=9.05ms
+[ablation] seed456 w_50_50_0  tau=(0.980,0.980) mAP50=0.9050 shares P3/P4/Full=0.00/0.54/0.46 lat=9.26ms
+[ablation] seed456 w_50_0_50  tau=(0.980,0.995) mAP50=0.9050 shares P3/P4/Full=0.00/0.79/0.21 lat=9.12ms
+[ablation] seed456 w_0_50_50  tau=(0.980,0.980) mAP50=0.9050 shares P3/P4/Full=0.00/0.34/0.66 lat=9.39ms
+[ablation] seed456 w_equal    tau=(0.860,0.985) mAP50=0.9049 shares P3/P4/Full=0.01/0.52/0.47 lat=9.27ms
+[ablation] seed789 default    tau=(0.850,0.990) mAP50=0.9064 shares P3/P4/Full=0.04/0.01/0.95 lat=9.50ms
+[ablation] seed789 h32        tau=(0.980,0.985) mAP50=0.9067 shares P3/P4/Full=0.00/0.97/0.03 lat=8.96ms
+[ablation] seed789 h64        tau=(0.880,0.990) mAP50=0.9067 shares P3/P4/Full=0.02/0.01/0.97 lat=9.52ms FALLBACK
+[ablation] seed789 h256       tau=(0.850,0.990) mAP50=0.9063 shares P3/P4/Full=0.04/0.02/0.94 lat=9.50ms
+[ablation] seed789 linear     tau=(0.980,0.985) mAP50=0.9068 shares P3/P4/Full=0.00/0.58/0.42 lat=9.19ms
+[ablation] seed789 w_conf     tau=(0.980,0.990) mAP50=0.9066 shares P3/P4/Full=0.00/1.00/0.00 lat=8.94ms FALLBACK
+[ablation] seed789 w_count    tau=(0.980,0.950) mAP50=0.9066 shares P3/P4/Full=0.01/0.86/0.13 lat=9.01ms
+[ablation] seed789 w_iou      tau=(0.980,0.995) mAP50=0.9067 shares P3/P4/Full=0.00/0.86/0.14 lat=9.02ms
+[ablation] seed789 w_50_50_0  tau=(0.980,0.980) mAP50=0.9068 shares P3/P4/Full=0.00/0.32/0.68 lat=9.34ms
+[ablation] seed789 w_50_0_50  tau=(0.850,0.995) mAP50=0.9066 shares P3/P4/Full=0.02/0.94/0.04 lat=8.96ms FALLBACK
+[ablation] seed789 w_0_50_50  tau=(0.980,0.975) mAP50=0.9066 shares P3/P4/Full=0.00/0.93/0.07 lat=8.98ms
+[ablation] seed789 w_equal    tau=(0.850,0.985) mAP50=0.9064 shares P3/P4/Full=0.04/0.40/0.56 lat=9.27ms
+[ablation] seed1024 default    tau=(0.850,0.985) mAP50=0.9054 shares P3/P4/Full=0.07/0.05/0.87 lat=9.49ms
+[ablation] seed1024 h32        tau=(0.850,0.985) mAP50=0.9063 shares P3/P4/Full=0.02/0.06/0.92 lat=9.51ms
+[ablation] seed1024 h64        tau=(0.870,0.985) mAP50=0.9061 shares P3/P4/Full=0.04/0.04/0.92 lat=9.52ms
+[ablation] seed1024 h256       tau=(0.850,0.985) mAP50=0.9053 shares P3/P4/Full=0.09/0.11/0.81 lat=9.45ms
+[ablation] seed1024 linear     tau=(0.980,0.985) mAP50=0.9064 shares P3/P4/Full=0.00/0.42/0.58 lat=9.31ms
+[ablation] seed1024 w_conf     tau=(0.980,0.995) mAP50=0.9063 shares P3/P4/Full=0.00/1.00/0.00 lat=8.96ms FALLBACK
+[ablation] seed1024 w_count    tau=(0.850,0.950) mAP50=0.9052 shares P3/P4/Full=0.10/0.13/0.77 lat=9.43ms
+[ablation] seed1024 w_iou      tau=(0.980,0.995) mAP50=0.9063 shares P3/P4/Full=0.00/0.82/0.18 lat=9.07ms
+[ablation] seed1024 w_50_50_0  tau=(0.980,0.970) mAP50=0.9063 shares P3/P4/Full=0.01/0.94/0.05 lat=9.00ms
+[ablation] seed1024 w_50_0_50  tau=(0.980,0.995) mAP50=0.9063 shares P3/P4/Full=0.00/1.00/0.00 lat=8.97ms FALLBACK
+[ablation] seed1024 w_0_50_50  tau=(0.980,0.970) mAP50=0.9063 shares P3/P4/Full=0.00/0.62/0.38 lat=9.19ms
+[ablation] seed1024 w_equal    tau=(0.850,0.980) mAP50=0.9053 shares P3/P4/Full=0.06/0.54/0.39 lat=9.20ms

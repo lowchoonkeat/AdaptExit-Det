@@ -1,0 +1,6 @@
+[stats] seed42: P3-Full: -0.45 ms, P4-Full: -0.61 ms, Adaptive_trans-P4: +1.13 ms, Adaptive_own-P4: +0.96 ms, PostNMS_trans-P4: +0.65 ms, PostNMS_own-P4: +0.66 ms, Adaptive_own-PostNMS_own: +0.30 ms
+[stats] seed123: P3-Full: -0.24 ms, P4-Full: -0.37 ms, Adaptive_trans-P4: +0.92 ms, Adaptive_own-P4: +0.97 ms, PostNMS_trans-P4: +0.55 ms, PostNMS_own-P4: +0.58 ms, Adaptive_own-PostNMS_own: +0.40 ms
+[stats] seed456: P3-Full: -0.52 ms, P4-Full: -0.63 ms, Adaptive_trans-P4: +1.21 ms, Adaptive_own-P4: +0.58 ms, PostNMS_trans-P4: +0.57 ms, PostNMS_own-P4: +0.57 ms, Adaptive_own-PostNMS_own: +0.01 ms
+[stats] seed789: P3-Full: -0.56 ms, P4-Full: -0.59 ms, Adaptive_trans-P4: +1.15 ms, Adaptive_own-P4: +1.15 ms, PostNMS_trans-P4: +0.66 ms, PostNMS_own-P4: +0.55 ms, Adaptive_own-PostNMS_own: +0.60 ms
+[stats] seed1024: P3-Full: -0.45 ms, P4-Full: -0.60 ms, Adaptive_trans-P4: +1.15 ms, Adaptive_own-P4: +1.10 ms, PostNMS_trans-P4: +0.54 ms, PostNMS_own-P4: +0.62 ms, Adaptive_own-PostNMS_own: +0.48 ms
+[stats] cross-seed: {'P3-Full': (-0.446, 0.0013998395489313114), 'P4-Full': (-0.561, 0.00031208277938091065), 'Adaptive_trans-P4': (1.112, 2.1650631382860705e-05), 'Adaptive_own-P4': (0.953, 0.0007155792611101617), 'PostNMS_trans-P4': (0.594, 2.0279432328572668e-05), 'PostNMS_own-P4': (0.595, 5.993539125441187e-06), 'Adaptive_own-PostNMS_own': (0.358, 0.02316676512220603)}

@@ -1,0 +1,23 @@
+Model summary (fused): 73 layers, 3,132,707 parameters, 0 gradients
+python.exe : USDT:2026-12-09 11:52:07 39712:28744 
+C:\actions-runner\_work\pytorch\pytorch\third_party\kineto\libkineto\src\SyncActivityProfilerHandler.cpp:39] 
+profiler_start
+At code/run_all.ps1:27 char:5
++     & $py @pyArgs *>> $log
++     ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (USDT:2026-12-09... profiler_start:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+USDT:2026-12-09 11:52:08 39712:28744 
+C:\actions-runner\_work\pytorch\pytorch\third_party\kineto\libkineto\src\SyncActivityProfilerHandler.cpp:46] 
+profiler_stop
+USDT:2026-12-09 11:52:18 39712:28744 
+C:\actions-runner\_work\pytorch\pytorch\third_party\kineto\libkineto\src\SyncActivityProfilerHandler.cpp:39] 
+profiler_start
+USDT:2026-12-09 11:52:19 39712:28744 
+C:\actions-runner\_work\pytorch\pytorch\third_party\kineto\libkineto\src\SyncActivityProfilerHandler.cpp:46] 
+profiler_stop
+[gflops:fused] {'P3': (7.618, 11.83), 'P4': (8.129, 5.92), 'Full': (8.64, 0.0)} whole-graph thop: 8.64
+[gflops:unfused] {'P3': (7.72, 11.78), 'P4': (8.237, 5.87), 'Full': (8.751, 0.0)} whole-graph thop: 8.751
+[profile] seed42 Full: wall 8.27 ms, kernels/img 318, kernel time 15.71 ms, CPU 6.34 ms, NMS gpu 1.54 ms
+[profile] seed42 P4: wall 8.80 ms, kernels/img 296, kernel time 14.97 ms, CPU 6.01 ms, NMS gpu 1.45 ms
